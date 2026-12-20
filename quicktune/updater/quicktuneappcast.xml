@@ -6,6 +6,17 @@
         <description>Most recent changes with links to updates.</description>
         <language>en</language>
         <item>
+            <title>7.7.0</title>
+            <description><![CDATA[
+                <ul style="font-size:10pt;"><li>Built with Xcode 27.3</li><li>Now requires macOS 15 "Sequoia"</li></ul>
+            ]]></description>
+            <pubDate>Sun, 20 Dec 2026 09:52:34 -0800</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>7.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://marioaguzman.github.io/quicktune/updater/QuickTune.dmg" length="8605759" type="application/octet-stream" sparkle:edSignature="ZsSYELrGQoGG2qfQDC0RdUsyX6h1QMlRgNl54Yjj9b9jBiIjXGPSsnhon+ja75AbdfgjN9HzhuiORfTjAuCoBA=="/>
+        </item>
+        <item>
             <title>7.6.1</title>
             <description><![CDATA[
 		<p><b>New in this update:</b></p>
