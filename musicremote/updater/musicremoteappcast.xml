@@ -6,6 +6,17 @@
         <description>Most recent changes with links to updates.</description>
         <language>en</language>
         <item>
+            <title>1.8.0</title>
+            <description><![CDATA[
+                <ul style="font-size:10pt;"><li>Built with Xcode 27.3</li><li>Now requires macOS 15 "Sequoia"</li></ul>
+            ]]></description>
+            <pubDate>Sun, 20 Dec 2026 10:40:56 -0800</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://marioaguzman.github.io/musicremote/updater/Music%20Remote.dmg" length="4074075" type="application/octet-stream" sparkle:edSignature="HiyuLP0DYeXeZgrwdpiHEvTpHIJ0tWIM1GtPYypdSTfMd54Jk5pDW2ozEMtNfHe9+13YfsPBfGW5i+jnQbChDQ=="/>
+        </item>
+        <item>
             <title>1.7.1</title>
             <description><![CDATA[
                 <ul style="font-size:10pt;"><li>Support for macOS Tahoe and macOS Golden Gate</li></ul>

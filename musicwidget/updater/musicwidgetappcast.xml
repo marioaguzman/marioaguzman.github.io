@@ -6,6 +6,17 @@
         <description>Most recent changes with links to updates.</description>
         <language>en</language>
         <item>
+            <title>1.31.0</title>
+            <description><![CDATA[
+                <ul style="font-size:10pt;"><li>Built with Xcode 27.3</li><li>Now requires macOS 15 "Sequoia"</li></ul>
+            ]]></description>
+            <pubDate>Sun, 20 Dec 2026 10:25:52 -0800</pubDate>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>1.31.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://marioaguzman.github.io/musicwidget/updater/Music%20Widget.dmg" length="4934082" type="application/octet-stream" sparkle:edSignature="6+fKpP7Rl5kR2U+J9GCn+GqtfBqOVGOQmAmI3olGIjph0FsIOVPQU0NYUSb0XWylWa+jD/RKQywYLbBs0FbXAw=="/>
+        </item>
+        <item>
             <title>1.30.1</title>
             <description><![CDATA[
 				<p><b>New in this update:</b></p>
