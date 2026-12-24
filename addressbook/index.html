@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" 
+			integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+		<meta property="og:title" content="Address Book for macOS">
+		<meta property="og:type" content="website">
+		<meta property="og:description" content="A native Macintosh app for managing your contacts.">
+		<meta property="og:site_name" content="marioaguzman.github.io">
+		<meta property="og:url" content="https://marioaguzman.github.io/addressbook/">
+		<!-- <meta property="og:image" content=""> -->
+		<meta name="twitter:card" content="summary_large_image">
+		<meta name="twitter:site" content="@MarioGuzman">
+		<meta name="twitter:creator" content="@MarioGuzman">
+		<meta name="twitter:title" content="Address Book for macOS">
+		<meta name="twitter:description" content="A native Macintosh app for managing your contacts.">
+		<!-- <meta name="twitter:image" content=""> -->
+		<meta name="fediverse:creator" content="@marioguzman@mastodon.social">
+		<meta name="author" content="Mario Guzman">
+		<title>Address Book</title>
+		<style>
+			.hero-download-button {
+				margin-top: 6pt;
+			}
+			@media (min-width: 768px) and (max-width: 991.98px) {
+				.hero-download-button {
+					margin-top: 4pt;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+		<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+		<!-- START Header Nav. -->
+		<nav class="navbar sticky-top navbar-expand-lg navbar-dark bg-dark">
+			<a class="navbar-brand" href="https://marioaguzman.github.io/">Mario Guzman</a>
+			<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" 
+				aria-expanded="false" aria-label="Toggle navigation">
+			<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+				<ul class="navbar-nav mr-auto mt-2 mt-lg-0">
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Apps</a>
+						<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+							<h6 class="dropdown-header"><b>MUSIC</b></h6>
+							<a class="dropdown-item" href="https://marioaguzman.github.io/music/"><b>Overview</b></a>
+							<a class="dropdown-item" href="https://marioaguzman.github.io/musicwidget/"><b>&emsp;Music Widget</b></a>
+							<a class="dropdown-item" href="https://marioaguzman.github.io/musicminiplayer/"><b>&emsp;Music MiniPlayer</b></a>
+							<a class="dropdown-item" href="https://marioaguzman.github.io/musicremote/"><b>&emsp;Music Remote</b></a>
+							<a class="dropdown-item" href="https://marioaguzman.github.io/quicktune/"><b>&emsp;QuickTune </b></a>
+							<div class="dropdown-divider"></div>
+							<h6 class="dropdown-header"><b>PDX TRANSIT</b></h6>
+							<a class="dropdown-item" href="https://marioaguzman.github.io/pdxtransit/"><b>Overview</b></a>
+							<a class="dropdown-item" href="https://marioaguzman.github.io/pdxtransit/ios/"><b>&emsp;PDX Transit </b>
+							<span>
+							<sup style="color: #bf4800;">
+							<small><b>NEW</b></small>
+							</sup>
+							</span></a>
+							<a class="dropdown-item" href="https://marioaguzman.github.io/pdxtransit/macos/"><b>&emsp;PDX Transit</b> <small class="text-muted">for Mac</small></a>
+						</div>
+					</li>
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Design</a>
+						<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+							<h6 class="dropdown-header"><b>Macintosh</b></h6>
+							<a class="dropdown-item" href="https://marioaguzman.github.io/design/"><b>Design Guidelines</b></a>
+							<a class="dropdown-item" href="https://marioaguzman.github.io/design/layoutguidelines"><b>&emsp;Layout Guidelines</b></a>
+							<a class="dropdown-item" href="https://marioaguzman.github.io/design/toolbarguidelines"><b>&emsp;Toolbar Guidelines</b></a>
+							<a class="dropdown-item" href="https://marioaguzman.github.io/design/sidebarguidelines"><b>&emsp;Sidebar Guidelines</b></a>
+							<a class="dropdown-item" href="https://marioaguzman.github.io/design/inspectorguidelines"><b>&emsp;Inspector Guidelines</b><span>
+							<sup style="color: #bf4800;">
+							<small><b> NEW</b></small>
+							</sup>
+							</span>
+							</a>
+						</div>
+					</li>
+					
+					
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Find Me</a>
+						<div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+							<h6 class="dropdown-header"><b>Professional</b></h6>
+							<a class="dropdown-item" href="https://www.linkedin.com/in/marioguzman/"><b>&emsp;LinkedIn</b></a>
+							<a class="dropdown-item" href="https://github.com/marioaguzman"><b>&emsp;GitHub</b></a>
+							<div class="dropdown-divider"></div>
+							<h6 class="dropdown-header"><b>Social</b></h6>
+							<a class="dropdown-item" href="https://mastodon.social/@marioguzman"><b>&emsp;Mastodon</b></a>
+							<a class="dropdown-item" href="https://bsky.app/profile/marioguzman.bsky.social"><b>&emsp;Bluesky</b></a>
+							<div class="dropdown-divider"></div>
+							<h6 class="dropdown-header"><b>More</b></h6>
+							<a class="dropdown-item" href="https://itunes.apple.com/profile/marioguzman"><b>&emsp;Apple Music</b></a>
+						</div>
+					</li>
+					<!--<li class="nav-item active"><a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a></li>-->
+					<!--<li class="nav-item"><a class="nav-link disabled" href="#">Disabled</a></li>-->
+				</ul>
+			</div>
+		</nav>
+		<!-- END Header Nav. -->
+		<div class="container" style="margin-top: 24pt; margin-bottom: 32pt;">
+			<!-- Hero -->
+			<div class="row">
+				<div class="col-lg-12">
+					<!-- Small displays: centered and stacked -->
+					<div class="d-md-none text-center mb-3">
+						<img
+							srcset="images/ab_hero_title_centered@2x.png 2x"
+							src="images/ab_hero_title_centered@2x.png"
+							style="width: 244.5px; max-width: 100%; height: auto; margin-bottom: 10pt;"
+							alt="Address Book">
+						<img
+							srcset="images/ab_box_small_centered@2x.png 2x"
+							src="images/ab_box_small_centered@2x.png"
+							width="510" height="390"
+							style="display: block; margin: 0 auto; max-width: 100%; height: auto;"
+							alt="Address Book box">
+						<img
+							srcset="images/abdownloadbtn.png,
+							    images/abdownloadbtn@2x.png 2x"
+							src="images/abdownloadbtn.png"
+							width="200" height="75"
+							style="display: block; margin: -4pt auto 0; max-width: 100%; height: auto;"
+							alt="Download Address Book">
+						<small class="text-muted" style="font-size: 67%;">Box render by Tuomas Hämäläinen<sup>*</sup></small>
+					</div>
+
+					<!-- Medium and large displays: image on left, text on right -->
+					<div class="row align-items-center d-none d-md-flex">
+						<div class="col-md-6 d-flex justify-content-end">
+							<img
+								srcset="images/ab_box@2x.png 2x"
+								src="images/ab_box@2x.png"
+								width="570" height="410"
+								style="max-width: 100%; height: auto;"
+								alt="Address Book box">
+						</div>
+						<div class="col-md-6 d-flex flex-column justify-content-center align-items-start">
+							<img
+								class="d-block d-lg-none"
+								srcset="images/ab_hero_title_left_justified_small@2x.png 2x"
+								src="images/ab_hero_title_left_justified_small@2x.png"
+								style="width: 214px; max-width: 100%; height: auto;"
+								alt="Address Book">
+							<img
+								class="d-none d-lg-block"
+							srcset="images/ab_hero_title_left_justified@2x.png 2x"
+							src="images/ab_hero_title_left_justified@2x.png"
+							style="width: 285px; max-width: 100%; height: auto;"
+								alt="Address Book">
+							<small class="text-muted" style="padding-top: 6pt; font-size: 67%;">Box render by Tuomas Hämäläinen<sup>*</sup></small>
+							<img
+								srcset="images/abdownloadbtn.png,
+									    images/abdownloadbtn@2x.png 2x"
+								src="images/abdownloadbtn.png"
+								width="200" height="75"
+							class="hero-download-button"
+							style="margin-left: -1pt; max-width: 100%; height: auto;"
+								alt="Download Address Book">
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- Small displays: centered -->
+			<div class="row d-md-none">
+				<div class="col-12 text-center">
+					<p>Address Book is a new app to manage your contacts from the built-in Contacts app in macOS. With Address Book, you can create, edit, delete, and organize your contacts into groups, just as you would with Contacts. However, Address Book works and behaves as how you would expect from a utility app. In a world where every app attempts to deliver a whole immersive experience, even for the most basic tasks, Address Book was designed to be just that, an Address Book. Nothing more, nothing less. Everything is straightforward and logical. <i>Unapologetically Macintosh</i>.</p>
+				</div>
+			</div>
+
+			<!-- Medium and large displays: left aligned -->
+			<div class="row d-none d-md-flex">
+				<div class="col-10 offset-1 text-left">
+					<p>Address Book is a new app to manage your contacts from the built-in Contacts app in macOS. With Address Book, you can create, edit, delete, and organize your contacts into groups, just as you would with Contacts. However, Address Book works and behaves as how you would expect from a utility app. In a world where every app attempts to deliver a whole immersive experience, even for the most basic tasks, Address Book was designed to be just that, an Address Book. Nothing more, nothing less. Everything is straightforward and logical. <i>Unapologetically Macintosh</i>.</p>
+				</div>
+			</div>
+
+			<div class="row">
+				<div class="col-12">
+					<picture style="display: block; width: 100%; max-width: 971px; margin: 0 auto;">
+						<source
+							srcset="images/abwindow_dark@2x.png"
+							media="(prefers-color-scheme: dark)">
+						<img
+							src="images/abwindow_light@2x.png"
+							width="971" height="666"
+							style="display: block; width: 100%; height: auto;"
+							alt="Address Book main window">
+					</picture>
+				</div>
+			</div>
+			
+			<hr />
+
+			<div class="row align-items-center" style="padding-top: 8pt;">
+				<div class="col-md-7">
+					<picture style="display: block; width: 100%; max-width: 572px; margin: 0 auto;">
+						<source
+							srcset="images/edit_window_dark@2x.png"
+							media="(prefers-color-scheme: dark)">
+						<img
+							src="images/edit_window_light@2x.png"
+							width="572" height="548"
+							style="display: block; width: 100%; height: auto;"
+							alt="Address Book edit contact window">
+					</picture>
+				</div>
+				<div class="col-md-5">
+					<h4>Create, Edit, Remove</h4>
+					<p>Address Book is a wrapper application around the Contacts framework<sup>0</sup> provided by macOS. This means all your stored contacts appear in Address Book and any additions, changes, or deletions carry over to the Contacts app and vice versa. Create, Edit, Delete with ease. And because creating or editing a contact opens a brand-new window, the main application window is not blocked. </p>
+				</div>
+			</div>
+			
+			<div class="row align-items-center" style="padding-top: 8pt;">
+				<div class="col-md-7 order-md-2">
+					<picture style="display: block; width: 100%; max-width: 560px; margin: 0 auto;">
+						<source
+							srcset="images/groups_dark@2x.png"
+							media="(prefers-color-scheme: dark)">
+						<img
+							src="images/groups_light@2x.png"
+							width="560" height="379"
+							style="display: block; width: 100%; height: auto;"
+							alt="Address Book contact groups">
+					</picture>
+				</div>
+				<div class="col-md-5 order-md-1">
+					<h4>Organize with Groups</h4>
+					<p>Address Book allows you to organize your contacts using familiar methods to all Macintosh users. Drag and drop contacts into a group, control-click and select a group, use the menu bar, etc. Organizing your contacts couldn't be easier with any and all methods available to you that you'd come to expect from a Mac app.</p>
+				</div>
+			</div>
+			
+			<div class="row align-items-center" style="padding-top: 8pt;">
+				<div class="col-md-7 order-md-1">
+					<picture style="display: block; width: 100%; max-width: 560px; margin: 0 auto; padding-bottom: 32pt;">
+						<source
+							srcset="images/ab_search_dark@2x.png"
+							media="(prefers-color-scheme: dark)">
+						<img
+							src="images/ab_search_light@2x.png"
+							width="560" height="379"
+							style="display: block; width: 100%; height: auto;"
+							alt="Address Book contact actions menu">
+					</picture>
+				</div>
+				<div class="col-md-5 order-md-2">
+					<h4>Searching</h4>
+					<p>What's a Mac app without powerful search? Address Book crunches through most contact details such as all contact names, job title, company name, notes, phone numbers, email addresses, physical addresses, URL links, and more. And don't worry, it does well with capitalization and accents (for those international friends you may have).</p>
+				</div>
+			</div>
+			
+			<div class="row align-items-center" style="padding-top: 8pt;">
+				<div class="col-md-7 order-md-2">
+					<picture style="display: block; width: 100%; max-width: 560px; margin: 0 auto;">
+						<source
+							srcset="images/contact_actions_dark@2x.png"
+							media="(prefers-color-scheme: dark)">
+						<img
+							src="images/contact_actions_light@2x.png"
+							width="560" height="379"
+							style="display: block; width: 100%; height: auto;"
+							alt="Address Book contact actions menu">
+					</picture>
+				</div>
+				<div class="col-md-5 order-md-1">
+					<h4>Place Calls, Initiate Texts, Begin Emails...</h4>
+					<p>When looking at a contact's details, clicking on the header for a phone number, email address, URL, etc. will show a contextual menu with options such as placing a call, sending a text, or begin an email. Address Book keeps it convenient to stay in touch with your family and friends.</p>
+				</div>
+			</div>
+			
+			<div class="row align-items-center" style="padding-top: 8pt;">
+				<div class="col-md-7">
+					<picture style="display: block; width: 100%; max-width: 721.5px; margin: 0 auto;">
+						<source
+							srcset="images/ab_prefs_dark@2x.png"
+							media="(prefers-color-scheme: dark)">
+						<img
+							src="images/ab_prefs_light@2x.png"
+							width="722" height="536"
+							style="display: block; width: 100%; height: auto;"
+							alt="Address Book preferences">
+					</picture>
+				</div>
+				<div class="col-md-5">
+					<h4>And more...</h4>
+					<p>Address Book is a native Macintosh app that looks, feels, and behaves just as you’d expect. Customize the app to suit your workflow, with two to four ways to accomplish many common tasks. Import and export vCard files, or print your contact information (yes, on paper, even in 2027). Every detail is designed with the familiar conventions of Macintosh software in mind.</p>
+				</div>
+			</div>
+			
+			
+			<div class="row align-items-center" style="padding-top: 8pt;">
+				<div class="col-md-6 order-md-2">
+					<picture style="display: block; width: 100%; max-width: 692.5px; margin: 0 auto;">
+						<source
+							srcset="images/help_dark@2x.png"
+							media="(prefers-color-scheme: dark)">
+						<img
+							src="images/help_light@2x.png"
+							width="693" height="732"
+							style="display: block; width: 100%; height: auto;"
+							alt="Address Book Help">
+					</picture>
+				</div>
+				<div class="col-md-6 order-md-1">
+					<h4>Need Help?</h4>
+					<p>Address Book comes with a comprehensive and fully illustrated Help Book with topics across all available features, workflows, and known issues<sup>1</sup>. If you have questions or want to learn how to complete a task, start here. To access the Help Book, click the Help menu in the menu bar and click "Address Book Help" or simply start typing in the search field of the Help menu.</p>
+				</div>
+			</div>
+			
+			<!-- Specs and Requirements -->
+			<div class="row">
+				<div class="col-12 py-4">
+					<h4>Specs and Requirements</h4>
+					<table class="table table-striped">
+						<tbody>
+							<tr>
+								<th scope="row">Software</th>
+								<td>macOS 26 Tahoe or newer. macOS 27 Golden Gate recommended.</td>
+							</tr>
+							<tr>
+								<th scope="row">Hardware</th>
+								<td>Macintosh computer with Apple Silicon or Intel processor.</td>
+							</tr>
+							<tr>
+								<th scope="row">Language</th>
+								<td>English (Localization in a future release)</td>
+							</tr>
+							<tr>
+								<th scope="row">Code</th>
+								<td>Native AppKit Application for Macintosh. Written in Swift & Objective-C.</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+
+			<!-- Technical Details -->
+			<div class="row">
+				<div class="col-12 py-4">
+					<h4>Technical stuff for the nerds</h4>
+					<p class="text-muted">
+						THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+						EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+						OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+						NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
+						BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+						ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+						CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+					</p>
+
+					<small class="text-muted">
+						<sup>*</sup> Address Book not sold, delivered, or available in physical boxed media. Box render by Tuomas Hämäläinen. Used for retro aesthetics only. 
+						<br>
+						<sup>0</sup> Contacts framework is built-in to macOS and allows for third party applications to read, add, edit, delete contacts and groups from your Contacts (app) database. 
+						<br>
+						<sup>1</sup> Please familiarize yourself with the Known Issues in Address Book. Most stem from bugs in the Contacts framework and most provide workarounds. Bugs with the Contacts framework have been sent to Apple as Feedback reports.
+						<br>
+					</small>
+
+				</div>
+			</div>
+
+			<!-- Footer Start -->
+			<div class="row">
+				<div class="col-md">
+					<hr>
+					<small><b>© 2019-2027 Mario A Guzman</b></small>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-md">
+					<small><b>Personal</b></small>
+					<ul class="list-unstyled text-small">
+						<li><a class="text-muted" rel="me" href="https://mastodon.social/@marioguzman">Mastodon</a></li>
+						<li><a class="text-muted" href="https://bsky.app/profile/marioguzman.bsky.social">Bluesky</a></li>
+						<li><a class="text-muted" href="https://itunes.apple.com/profile/marioguzman">Apple Music</a></li>
+						<li><a class="text-muted" href="https://github.com/marioaguzman">GitHub</a></li>
+						<li><a class="text-muted" href="https://www.linkedin.com/in/marioguzman/">LinkedIn</a></li>
+						<li><a class="text-muted" href="https://stackoverflow.com/users/2020101/mario-a-guzman">Stack Overflow</a></li>
+					</ul>
+				</div>
+				<div class="col-sm">
+					<small><b>Apps</b></small>
+					<ul class="list-unstyled text-small">
+						<li><a class="text-muted" href="https://marioaguzman.github.io/music/">Music<small class="text-muted"> Mac</small></a></li>
+						<li><a class="text-muted" href="https://marioaguzman.github.io/musicwidget/">Music Widget</a></li>
+						<li><a class="text-muted" href="https://marioaguzman.github.io/musicminiplayer/">Music MiniPlayer</a></li>
+						<li><a class="text-muted" href="https://marioaguzman.github.io/musicremote/">Music Remote</a></li>
+						<li><a class="text-muted" href="https://marioaguzman.github.io/quicktune/">QuickTune</a></li>
+						<li><a class="text-muted" href="https://marioaguzman.github.io/pdxtransit/ios/">PDX Transit <small class="text-muted">iOS, watchOS</small></a></li>
+						<li><a class="text-muted" href="https://marioaguzman.github.io/pdxtransit/macos/">PDX Transit <small class="text-muted">Mac</small></a></li>
+					</ul>
+				</div>
+				<div class="col-sm">
+					<small><b>Downloads</b></small>
+					<ul class="list-unstyled text-small">
+						<li><a class="text-muted" href="https://marioaguzman.github.io/musicwidget/updater/Music%20Widget.dmg">Music Widget <small class="text-muted">Mac</small></a></li>
+						<li><a class="text-muted" href="https://marioaguzman.github.io/musicminiplayer/updater/Music%20MiniPlayer.dmg">Music MiniPlayer <small class="text-muted">Mac</small></a></li>
+						<li><a class="text-muted" href="https://marioaguzman.github.io/musicremote/updater/Music%20Remote.dmg">Music Remote <small class="text-muted">Mac</small></a></li>
+						<li><a class="text-muted" href="https://marioaguzman.github.io/quicktune/updater/QuickTune.dmg">QuickTune <small class="text-muted">Mac</small></a></li>
+						<li><a class="text-muted" href="https://itunes.apple.com/us/app/pdx-transit/id1446232545?mt=12">PDX Transit <small class="text-muted">Mac</small></a></li>
+						<li><a class="text-muted" href="https://itunes.apple.com/us/app/pdx-transit/id1010532756?mt=8">PDX Transit <small class="text-muted">iOS, watchOS</small></a></li>
+					</ul>
+				</div>
+			</div>
+			<!-- Footer End -->
+		</div>
+	</body>
+</html>
